@@ -1,9 +1,7 @@
-import io.github.bonigarcia.wdm.managers.ChromeDriverManager;
 import org.junit.After;
 import org.junit.Before;
 import org.junit.Test;
 import org.openqa.selenium.WebDriver;
-import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.edge.EdgeDriver;
 
 import static org.junit.Assert.assertEquals;
@@ -13,7 +11,7 @@ public class firstSeleniumTestAssertion {
 
     @Before
     public void setUp() {
-        driver = new EdgeDriver();  // ChromeDriver initialization
+        driver = new EdgeDriver();
     }
 
     @Test
