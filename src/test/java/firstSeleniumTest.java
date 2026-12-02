@@ -12,7 +12,7 @@ public class firstSeleniumTest {
 
     @Before
     public void setUp() {
-        System.setProperty("webdriver.chrome.driver", "src/test/resources/chromedriver.exe");
+
 
         ChromeOptions options = new ChromeOptions();
         options.addArguments("--remote-allow-origins=*");

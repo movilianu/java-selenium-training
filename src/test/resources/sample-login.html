@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Sample Login Form</title></head>
+<body>
+  <h1>Sample Login Form</h1>
+  <form id="login">
+    <label for="alias">Demo alias</label>
+    <input id="alias">
+    <button id="submit">Continue</button>
+    <p id="result" role="status"></p>
+  </form>
+  <script>
+    document.querySelector('#login').onsubmit = event => {
+      event.preventDefault();
+      const alias = document.querySelector('#alias').value.trim();
+      document.querySelector('#result').textContent = alias ? 'Welcome, ' + alias : 'Enter a demo alias';
+    };
+  </script>
+</body>
+</html>
